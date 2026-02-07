@@ -1,0 +1,10 @@
+<?php
+
+declare(strict_types=1);
+
+/**
+ * Copy to steamconfig.local.php and set your values.
+ * Do NOT put real API keys in this example file – steamconfig.local.php is in .gitignore.
+ */
+define('STEAM_API_KEY', '');
+define('STEAM_OPENID_REALM', '');

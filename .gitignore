@@ -1,0 +1,2 @@
+# Local config with API key – do not commit
+include/steamconfig.local.php
